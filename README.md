@@ -7,6 +7,7 @@ assets, not in git.
 | Release | Files | Used by | From | Licence |
 |---|---|---|---|---|
 | [`rmvpe-ncnn-v1`](https://github.com/koshizuow/models/releases/tag/rmvpe-ncnn-v1) | `rmvpe.ncnn.param`, `rmvpe.ncnn.bin` (181 MB) | [Kotone](https://github.com/koshizuow/kotone-pitch-editor) | RMVPE, the RVC project's weights, converted to ncnn | MIT ([rmvpe-ncnn/](rmvpe-ncnn/)) |
+| [`yorishiro-tracking-v1`](https://github.com/koshizuow/models/releases/tag/yorishiro-tracking-v1) | `yorishiro-tracking-v1.tar.gz` (20 MB) | [Yorishiro](https://github.com/koshizuow/yorishiro) | MediaPipe's face and hand models, ICT-FaceKit fit data, Yorishiro's eye model | Apache-2.0, MIT ([yorishiro-tracking/](yorishiro-tracking/)) |
 
 ## Rules
 
